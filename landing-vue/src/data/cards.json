@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Vampiro Nosferatu",
+    "image": "https://yucatancultura.com/wp-content/uploads/2022/03/nosferatuENTRADA-1024x452-1.jpg",
+    "description": "Criaturas antiguas y deformes que viven en las sombras. Son rápidos, silenciosos y temidos por su apariencia monstruosa."
+  },
+  {
+    "id": 2,
+    "title": "Vampiro Strigoi",
+    "image": "https://substackcdn.com/image/fetch/$s_!_nQg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe693d4b1-5b9f-4c5f-b6e3-958b6bc99631_463x781.jpeg",
+    "description": "Vampiros del folclore rumano que pueden transformarse en animales y manipular la mente de sus víctimas."
+  },
+  {
+    "id": 3,
+    "title": "Vampiro Noble",
+    "image": "https://static.wixstatic.com/media/607d77_9c2c7f7307464abfba68b1a1699ca902~mv2.jpg/v1/fill/w_925,h_375,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/607d77_9c2c7f7307464abfba68b1a1699ca902~mv2.jpg",
+    "description": "Vampiros aristocráticos que viven entre la alta sociedad mientras se alimentan de humanos."
+  }
+]
